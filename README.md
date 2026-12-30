@@ -5,18 +5,15 @@
 
 ### 바닷물을 끓여보는 중입니다. 🌊
 
+
 궁금한 게 생기면 일단 만들어 보는 개발자 **김현수**입니다.
 
 모스부호가 재미있어서 웹 서비스를 만들었더니, 출시 **3일** 만에 **하루 1,500명**이 방문했습니다.
 
-**6개월간** 팀 기반 사이드 프로젝트에서 거의 하루도 빠짐없이 데일리 스크럼에 참여하며 실서비스를 개발하고 운영해 왔습니다.
+**6개월간** 팀 기반 사이드 프로젝트에서 실서비스를 개발하고 운영하며, 다양한 직군과 협업하고 실무형 개발 환경에 적응하는 경험을 쌓았습니다.
 
-다양한 직군과 협업하고 실무형 개발 환경에 적응하며, 맡은 기능뿐만 아니라 서비스 전반의 문제에도 관심을 가져왔습니다.
-
-느린 웹페이지를 개선하다 보니 _웹 성능_에, 배포 이후의 문제를 마주하다 보니 _테스트와 모니터링_에, 직접 서비스를 운영하다 보니 _데이터와 그로스_에도 관심이 생겼습니다.
-
+느린 웹페이지를 개선하다 보니 웹 성능에, 배포 이후의 문제를 마주하다 보니 _테스트와 모니터링에_, 직접 서비스를 운영하다 보니 _데이터와 그로스_에도 관심이 생겼습니다.
 익숙하지 않은 환경에서 새로운 것을 배우고, 배운 것을 실제 서비스에 적용하는 과정이 즐겁습니다.
-
 그렇게 하나의 궁금증이 또 다른 궁금증으로 이어지는 개발을 하고 있습니다.
 
 _아직 끓여보고 싶은 바다가 많습니다._
@@ -28,156 +25,65 @@ _아직 끓여보고 싶은 바다가 많습니다._
 [![Tistory](https://img.shields.io/badge/Tistory-0369A1?style=flat-square&logo=tistory&logoColor=white)](https://hyeonsu-library.tistory.com/)
 [![Email](https://img.shields.io/badge/Email-082F49?style=flat-square&logo=gmail&logoColor=white)](mailto:hyeonsukim05@gmail.com)
 
-</div>
-
 <br/><br/>
 
 ### ⚓ What I'm Building · Projects
 
-<table width="100%">
-<tr>
-<td>
+#### 🌐 Morse Coin
 
-<h3>🌐 Morse Coin</h3>
+> 점과 선으로 전 세계를 연결하는 모스부호 학습 및 실시간 소통 플랫폼
 
-<sub>2026.12 ~ Present · Creator & Solo Developer</sub>
+2026.12 ~ Present · Creator & Solo Developer
 
-<br/><br/>
-
-<b>점과 선으로 전 세계를 연결하는 모스부호 학습 및 실시간 소통 플랫폼</b>
-
-<p>
 모스부호라는 작은 호기심에서 시작해 직접 기획하고 개발한 글로벌 웹 서비스입니다.
+
 단순히 기능을 구현하는 것에서 나아가, 실제 사용자 데이터를 기반으로 사람들이 서비스를 이용하는 이유와 다시 돌아오는 경험에 대해 고민하고 있습니다.
-</p>
 
-<table width="100%">
-<tr>
-<td align="center" width="50%">
-<h3>1,530명</h3>
-<b>Peak DAU</b><br/>
-<sub>출시 약 3일 만의 기록</sub>
-</td>
-<td align="center" width="50%">
-<h3>1,980회</h3>
-<b>Daily Page Views</b><br/>
-<sub>일일 페이지 조회수</sub>
-</td>
-</tr>
-</table>
+<div align="left">
 
-<br/>
+▪ 출시 약 3일 만에 최고 일일 활성 사용자 <b>1,530명</b> 달성<br/>
+▪ 일일 페이지 조회수 약 <b>1,980회</b> 기록<br/>
+▪ 3D 인터랙티브 학습 UI 및 실시간 대결·익명 채팅 구현<br/>
+▪ GA4 기반 사용자 행동 추적 및 기능별 전환 퍼널 구축<br/>
+▪ 자체 A/B 테스트 시스템 및 회원가입 이탈 분석 환경 구축<br/>
+▪ 배포 버전별 전환율 비교 및 관리자용 그로스 분석 대시보드 개발<br/>
+▪ 10개국 이상 언어 지원 및 글로벌 서비스 운영
 
-<b>🫧 Product Development</b>
+</div>
 
-<p>
-3D 인터랙티브 학습 UI, 모스부호 입력 연습, 실시간 1:1 대결 및 익명 채팅을 구현하고,
-10개 이상 언어를 지원하는 글로벌 서비스 환경을 구축했습니다.
-</p>
+Product Development Growth Engineering Data-driven UX Internationalization
 
-<b>📊 Growth Engineering</b>
-
-<p>
-GA4 기반 사용자 행동 추적 및 기능별 전환 퍼널을 설계하고,
-자체 A/B 테스트 시스템과 회원가입 이탈 분석 환경을 구축했습니다.
-배포 버전별 전환율 비교 및 관리자용 그로스 분석 대시보드를 통해
-데이터 기반 제품 개선 환경을 마련했습니다.
-</p>
-
-<code>Product Development</code>
-<code>Growth Engineering</code>
-<code>Data-driven UX</code>
-<code>Internationalization</code>
-
-<br/><br/>
-
-<a href="https://morse-coin.vercel.app">
-<img src="https://img.shields.io/badge/Live_Service-0284C7?style=flat-square&logo=vercel&logoColor=white"/>
-</a>
-
-</td>
-</tr>
-</table>
+[![Live Service](https://img.shields.io/badge/Live_Service-0284C7?style=flat-square&logo=vercel&logoColor=white)](https://morse-coin.vercel.app)
 
 <br/>
 
-<table width="100%">
-<tr>
-<td>
+#### 🐾 Knockdog · 똑독
 
-<h3>🐾 Knockdog · 똑독</h3>
+> 반려견 보호자와 유치원을 연결하는 B2B2C 플랫폼
 
-<sub>2026 ~ Present · Frontend Developer</sub>
+2026 ~ Present · Frontend Developer
 
-<br/><br/>
+보호자와 유치원 원장에게 더 빠르고 안정적인 서비스를 제공하기 위해 웹·앱 개발부터 성능 최적화, 모니터링 및 개발 환경 개선까지 경험하고 있습니다.
 
-<b>반려견 보호자와 유치원을 연결하는 B2B2C 플랫폼</b>
+<div align="left">
 
-<p>
-보호자와 유치원 원장에게 더 빠르고 안정적인 서비스를 제공하기 위해
-웹·앱 개발부터 성능 최적화, 모니터링 및 개발 환경 개선까지 경험하고 있습니다.
-</p>
+▪ Next.js 및 React Native(Expo) 기반 웹·앱 서비스 개발<br/>
+▪ 원장 인증, 보호자 연결, 앨범 및 마이페이지 등 주요 사용자 플로우 개발<br/>
+▪ 원장 앨범 페이지 LCP <b>91.8% 개선 (118.6s → 9.7s)</b><br/>
+▪ JavaScript 번들 크기 <b>22.3MB → 4.2MB</b> 개선<br/>
+▪ Lighthouse CI 기반 웹 성능 측정 및 자동화 구축<br/>
+▪ Sentry 기반 오류 및 성능 모니터링 환경 구축<br/>
+▪ Playwright 기반 E2E 테스트<br/>
+▪ WebView–Native 경계 및 딥링크 이슈 분석·개선<br/>
+▪ Spring Boot 및 MySQL 기반 REST API 개발 및 연동<br/>
+▪ GA4 사용자 행동 분석 및 Jira 기반 스프린트 협업
 
-<table width="100%">
-<tr>
-<td align="center" width="50%">
-<h3>91.8%</h3>
-<b>LCP Reduction</b><br/>
-<sub>118.6s → 9.7s</sub>
-</td>
-<td align="center" width="50%">
-<h3>81.2%</h3>
-<b>Bundle Size Reduction</b><br/>
-<sub>22.3MB → 4.2MB</sub>
-</td>
-</tr>
-</table>
+</div>
 
-<br/>
+Frontend Engineering Web Performance Monitoring Test Automation
 
-<b>💻 Frontend Engineering</b>
-
-<p>
-Next.js 및 React Native(Expo) 기반 웹·앱 환경에서 원장 인증,
-보호자 연결, 앨범 및 마이페이지 등 주요 사용자 플로우를 개발했습니다.
-WebView–Native 경계 및 딥링크 이슈를 분석·개선하고,
-Spring Boot와 MySQL 기반 REST API 개발 및 연동을 경험했습니다.
-</p>
-
-<b>⚡ Performance & Reliability</b>
-
-<p>
-원장 앨범 페이지의 LCP 및 JavaScript 번들 크기를 개선하고,
-Lighthouse CI 기반 성능 측정 자동화와 Sentry 기반 오류·성능 모니터링,
-Playwright 기반 E2E 테스트 환경을 구축했습니다.
-</p>
-
-<b>🤝 Collaboration</b>
-
-<p>
-6개월간 거의 하루도 빠짐없이 데일리 스크럼에 참여하며
-기획·디자인·백엔드와 협업했습니다.
-Jira 기반 스프린트와 GA4 사용자 행동 분석을 통해
-실무형 개발 프로세스 및 서비스 운영 환경을 경험하고 있습니다.
-</p>
-
-<code>Frontend Engineering</code>
-<code>Web Performance</code>
-<code>Monitoring</code>
-<code>Test Automation</code>
-
-<br/><br/>
-
-<a href="https://home.knockdog.net">
-<img src="https://img.shields.io/badge/Live_Service-0284C7?style=flat-square&logo=googlechrome&logoColor=white"/>
-</a>
-<a href="https://github.com/PetCampus-Inc/daeng_v2_front">
-<img src="https://img.shields.io/badge/GitHub-082F49?style=flat-square&logo=github&logoColor=white"/>
-</a>
-
-</td>
-</tr>
-</table>
+[![Live Service](https://img.shields.io/badge/Live_Service-0284C7?style=flat-square&logo=googlechrome&logoColor=white)](https://home.knockdog.net)
+[![GitHub](https://img.shields.io/badge/GitHub-082F49?style=flat-square&logo=github&logoColor=white)](https://github.com/PetCampus-Inc/daeng_v2_front)
 
 <br/><br/>
 
@@ -271,10 +177,6 @@ Jira 기반 스프린트와 GA4 사용자 행동 분석을 통해
 | Year | Award |
 | :---: | :--- |
 | **2025** | **LIKELION 13th Line4thon Hackathon** – **PLINK** · **우수상** |
-
-<br/><br/>
-
-<div align="center">
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:082F49,50:0369A1,100:67E8F9&height=130&section=footer"/>
 
