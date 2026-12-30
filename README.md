@@ -169,42 +169,6 @@ _아직 끓여보고 싶은 바다가 많습니다._
 | :---: | :--- |
 | **2025** | **LIKELION 13th Line4thon Hackathon** – **PLINK** · **우수상** |
 
-<div align="center">
-
-### 🐠 Learning in Public
-
-모든 궁금증에 답을 찾을 수는 없지만,<br/>
-적어도 그 답을 찾아가는 과정은 기록하려고 합니다.
-
-개발하면서 마주한 문제와 해결 과정,<br/>
-그리고 그 과정에서 생긴 또 다른 궁금증들을 기록합니다.
-
-<br/>
-
-[![Velog](https://img.shields.io/badge/Velog-0891B2?style=for-the-badge&logo=velog&logoColor=white)](https://velog.io/@agness4011)
-[![Tistory](https://img.shields.io/badge/Tistory-0369A1?style=for-the-badge&logo=tistory&logoColor=white)](https://hyeonsu-library.tistory.com/)
-
-<br/><br/>
-
-### 📮 Contact
-
-새로운 프로젝트, 기술적인 이야기,<br/>
-그리고 서로의 궁금증을 나누는 것을 좋아합니다.
-
-<br/>
-
-**Email**
-
-hyeonsukim05@gmail.com <br/>
-hyeonsu-k@naver.com
-
-<br/>
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-082F49?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hyeonsukim/)
-[![Gmail](https://img.shields.io/badge/Gmail-0369A1?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hyeonsukim05@gmail.com)
-[![Naver](https://img.shields.io/badge/Naver-0891B2?style=for-the-badge&logo=naver&logoColor=white)](mailto:hyeonsu-k@naver.com)
-
-
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:082F49,50:0369A1,100:67E8F9&height=130&section=footer"/>
 
 </div>
