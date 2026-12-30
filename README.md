@@ -1,4 +1,3 @@
-
 <div align="center">
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:082F49,50:0369A1,100:67E8F9&height=240&section=header&text=Boil%20the%20Ocean.&fontSize=55&fontColor=ffffff&fontAlignY=38&desc=Hyeonsu's%20Github&descSize=18&descAlignY=58&animation=fadeIn"/>
@@ -39,17 +38,13 @@ _아직 끓여보고 싶은 바다가 많습니다._
 
 단순히 기능을 구현하는 것에서 나아가, 실제 사용자 데이터를 기반으로 사람들이 서비스를 이용하는 이유와 다시 돌아오는 경험에 대해 고민하고 있습니다.
 
-<div align="left">
-
-▪ 출시 약 3일 만에 최고 일일 활성 사용자 <b>1,530명</b> 달성<br/>
-▪ 일일 페이지 조회수 약 <b>1,980회</b> 기록<br/>
-▪ 3D 인터랙티브 학습 UI 및 실시간 대결·익명 채팅 구현<br/>
-▪ GA4 기반 사용자 행동 추적 및 기능별 전환 퍼널 구축<br/>
-▪ 자체 A/B 테스트 시스템 및 회원가입 이탈 분석 환경 구축<br/>
-▪ 배포 버전별 전환율 비교 및 관리자용 그로스 분석 대시보드 개발<br/>
-▪ 10개국 이상 언어 지원 및 글로벌 서비스 운영
-
-</div>
+- 출시 약 3일 만에 최고 일일 활성 사용자 **1,530명** 달성
+- 일일 페이지 조회수 약 **1,980회** 기록
+- 3D 인터랙티브 학습 UI 및 실시간 대결·익명 채팅 구현
+- GA4 기반 사용자 행동 추적 및 기능별 전환 퍼널 구축
+- 자체 A/B 테스트 시스템 및 회원가입 이탈 분석 환경 구축
+- 배포 버전별 전환율 비교 및 관리자용 그로스 분석 대시보드 개발
+- 10개국 이상 언어 지원 및 글로벌 서비스 운영
 
 Product Development Growth Engineering Data-driven UX Internationalization
 
@@ -65,20 +60,16 @@ Product Development Growth Engineering Data-driven UX Internationalization
 
 보호자와 유치원 원장에게 더 빠르고 안정적인 서비스를 제공하기 위해 웹·앱 개발부터 성능 최적화, 모니터링 및 개발 환경 개선까지 경험하고 있습니다.
 
-<div align="left">
-
-▪ Next.js 및 React Native(Expo) 기반 웹·앱 서비스 개발<br/>
-▪ 원장 인증, 보호자 연결, 앨범 및 마이페이지 등 주요 사용자 플로우 개발<br/>
-▪ 원장 앨범 페이지 LCP <b>91.8% 개선 (118.6s → 9.7s)</b><br/>
-▪ JavaScript 번들 크기 <b>22.3MB → 4.2MB</b> 개선<br/>
-▪ Lighthouse CI 기반 웹 성능 측정 및 자동화 구축<br/>
-▪ Sentry 기반 오류 및 성능 모니터링 환경 구축<br/>
-▪ Playwright 기반 E2E 테스트<br/>
-▪ WebView–Native 경계 및 딥링크 이슈 분석·개선<br/>
-▪ Spring Boot 및 MySQL 기반 REST API 개발 및 연동<br/>
-▪ GA4 사용자 행동 분석 및 Jira 기반 스프린트 협업
-
-</div>
+- Next.js 및 React Native(Expo) 기반 웹·앱 서비스 개발
+- 원장 인증, 보호자 연결, 앨범 및 마이페이지 등 주요 사용자 플로우 개발
+- 원장 앨범 페이지 LCP **91.8% 개선 (118.6s → 9.7s)**
+- JavaScript 번들 크기 **22.3MB → 4.2MB** 개선
+- Lighthouse CI 기반 웹 성능 측정 및 자동화 구축
+- Sentry 기반 오류 및 성능 모니터링 환경 구축
+- Playwright 기반 E2E 테스트
+- WebView–Native 경계 및 딥링크 이슈 분석·개선
+- Spring Boot 및 MySQL 기반 REST API 개발 및 연동
+- GA4 사용자 행동 분석 및 Jira 기반 스프린트 협업
 
 Frontend Engineering Web Performance Monitoring Test Automation
 
