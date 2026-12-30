@@ -3,51 +3,31 @@
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:082F49,50:0369A1,100:67E8F9&height=240&section=header&text=Boil%20the%20Ocean.&fontSize=55&fontColor=ffffff&fontAlignY=38&desc=Hyeonsu's%20Github&descSize=18&descAlignY=58&animation=fadeIn"/>
 
-# 바닷물을 끓여보는 중입니다. 🌊
+### 바닷물을 끓여보는 중입니다. 🌊
+
 
 궁금한 게 생기면 일단 만들어 보는 개발자 **김현수**입니다.
+모스부호가 재미있어서 웹 서비스를 만들었더니, 출시 **3일** 만에 **하루 1,500명**이 방문했습니다.
+**6개월간** 팀 기반 사이드 프로젝트에서 실서비스를 개발하고 운영하며, 다양한 직군과 협업하고 실무형 개발 환경에 적응하는 경험을 쌓았습니다.
 
-모스부호가 재미있어서 웹 서비스를 만들었더니,<br/>
-출시 3일 만에 하루 **1,500명**이 방문했습니다.
-
-느린 웹페이지를 개선하다 보니 웹 성능에 관심이 생겼고,<br/>
-직접 서비스를 운영하다 보니 데이터와 그로스에도 관심이 생겼습니다.
-
+느린 웹페이지를 개선하다 보니 웹 성능에, 배포 이후의 문제를 마주하다 보니 테스트와 모니터링에, 직접 서비스를 운영하다 보니 데이터와 그로스에도 관심이 생겼습니다.
+익숙하지 않은 환경에서 새로운 것을 배우고, 배운 것을 실제 서비스에 적용하는 과정이 즐겁습니다.
 그렇게 하나의 궁금증이 또 다른 궁금증으로 이어지는 개발을 하고 있습니다.
 
-아직 모르는 것도, 만들어 보고 싶은 것도 많습니다.
-
-**오늘도 바닷물 한 방울을 끓여봅니다.**
+아직 끓여보고 싶은 바다가 많습니다.
 
 <br/>
 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-082F49?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hyeonsukim/)
 [![Velog](https://img.shields.io/badge/Velog-0891B2?style=flat-square&logo=velog&logoColor=white)](https://velog.io/@agness4011)
 [![Tistory](https://img.shields.io/badge/Tistory-0369A1?style=flat-square&logo=tistory&logoColor=white)](https://hyeonsu-library.tistory.com/)
 [![Email](https://img.shields.io/badge/Email-082F49?style=flat-square&logo=gmail&logoColor=white)](mailto:hyeonsukim05@gmail.com)
 
-<br/>
+<br/><br/>
 
----
+### ⚓ What I'm Building · Projects
 
-## 🫧 Small Steps, Real Impact
-
-작은 호기심과 시도가 만들어낸 기록들.
-
-| **1,530명** | **91.8%** |
-| :---: | :---: |
-| Peak Daily Active Users | LCP Reduction |
-| Morse Coin | Knockdog |
-| 출시 3일 만의 기록 | 118.6s → 9.7s |
-
-</div>
-
-<br/>
-
----
-
-## ⚓ What I'm Building · Projects
-
-### 🌐 Morse Coin
+#### 🌐 Morse Coin
 
 > 점과 선으로 전 세계를 연결하는 모스부호 학습 및 실시간 소통 플랫폼
 
@@ -63,7 +43,7 @@
 - GA4 기반 사용자 행동 추적 및 기능별 전환 퍼널 구축
 - 자체 A/B 테스트 시스템 및 회원가입 이탈 분석 환경 구축
 - 배포 버전별 전환율 비교 및 관리자용 그로스 분석 대시보드 개발
-- 4개 언어 지원 및 글로벌 서비스 운영
+- 10개국 이상 언어 지원 및 글로벌 서비스 운영
 
 `Product Development` `Growth Engineering` `Data-driven UX` `Internationalization`
 
@@ -71,7 +51,7 @@
 
 <br/>
 
-### 🐾 Knockdog · 똑독
+#### 🐾 Knockdog · 똑독
 
 > 반려견 보호자와 유치원을 연결하는 B2B2C 플랫폼
 
@@ -95,15 +75,13 @@
 [![Live Service](https://img.shields.io/badge/Live_Service-0284C7?style=flat-square&logo=googlechrome&logoColor=white)](https://home.knockdog.net)
 [![GitHub](https://img.shields.io/badge/GitHub-082F49?style=flat-square&logo=github&logoColor=white)](https://github.com/PetCampus-Inc/daeng_v2_front)
 
-<br/>
+<br/><br/>
 
----
-
-## 🐚 My Toolbox · Tech Stack
+### 🐚 Tech Stack
 
 <div align="center">
 
-### Frontend & Mobile
+#### Frontend & Mobile
 
 ![React](https://img.shields.io/badge/React-082F49?style=for-the-badge&logo=react&logoColor=67E8F9)
 ![Next.js](https://img.shields.io/badge/Next.js-082F49?style=for-the-badge&logo=nextdotjs&logoColor=white)
@@ -114,14 +92,14 @@
 ![Expo](https://img.shields.io/badge/Expo-082F49?style=for-the-badge&logo=expo&logoColor=white)
 ![Vite](https://img.shields.io/badge/Vite-082F49?style=for-the-badge&logo=vite&logoColor=white)
 
-### Styling & Interaction
+#### Styling & Interaction
 
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-075985?style=for-the-badge&logo=tailwindcss&logoColor=67E8F9)
 ![Styled Components](https://img.shields.io/badge/Styled_Components-075985?style=for-the-badge&logo=styledcomponents&logoColor=white)
 ![Framer Motion](https://img.shields.io/badge/Framer_Motion-075985?style=for-the-badge&logo=framer&logoColor=white)
 ![i18next](https://img.shields.io/badge/i18next-075985?style=for-the-badge&logo=i18next&logoColor=white)
 
-### State & Data Fetching
+#### State & Data Fetching
 
 ![TanStack Query](https://img.shields.io/badge/TanStack_Query-0369A1?style=for-the-badge&logo=reactquery&logoColor=white)
 ![Zustand](https://img.shields.io/badge/Zustand-0369A1?style=for-the-badge)
@@ -131,27 +109,27 @@
 ![Zod](https://img.shields.io/badge/Zod-0369A1?style=for-the-badge&logo=zod&logoColor=white)
 ![ky](https://img.shields.io/badge/ky-0369A1?style=for-the-badge)
 
-### Performance, Testing & Monitoring
+#### Performance, Testing & Monitoring
 
 ![Lighthouse](https://img.shields.io/badge/Lighthouse-0284C7?style=for-the-badge&logo=lighthouse&logoColor=white)
 ![Sentry](https://img.shields.io/badge/Sentry-0284C7?style=for-the-badge&logo=sentry&logoColor=white)
 ![Playwright](https://img.shields.io/badge/Playwright-0284C7?style=for-the-badge)
 ![Storybook](https://img.shields.io/badge/Storybook-0284C7?style=for-the-badge&logo=storybook&logoColor=white)
 
-### Product Analytics & Growth
+#### Product Analytics & Growth
 
 ![GA4](https://img.shields.io/badge/Google_Analytics_4-0891B2?style=for-the-badge&logo=googleanalytics&logoColor=white)
 ![A/B Testing](https://img.shields.io/badge/A%2FB_Testing-0891B2?style=for-the-badge)
 ![Funnel Analysis](https://img.shields.io/badge/Funnel_Analysis-0891B2?style=for-the-badge)
 ![CRO](https://img.shields.io/badge/CRO-0891B2?style=for-the-badge)
 
-### Backend & Database
+#### Backend & Database
 
 ![Java](https://img.shields.io/badge/Java-0E7490?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-0E7490?style=for-the-badge&logo=springboot&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-0E7490?style=for-the-badge&logo=mysql&logoColor=white)
 
-### DevOps & Infrastructure
+#### DevOps & Infrastructure
 
 ![Docker](https://img.shields.io/badge/Docker-155E75?style=for-the-badge&logo=docker&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-155E75?style=for-the-badge&logo=vercel&logoColor=white)
@@ -160,7 +138,7 @@
 ![pnpm](https://img.shields.io/badge/pnpm-155E75?style=for-the-badge&logo=pnpm&logoColor=white)
 ![Turborepo](https://img.shields.io/badge/Turborepo-155E75?style=for-the-badge&logo=turborepo&logoColor=white)
 
-### Collaboration & Tools
+#### Collaboration & Tools
 
 ![GitHub](https://img.shields.io/badge/GitHub-164E63?style=for-the-badge&logo=github&logoColor=white)
 ![Figma](https://img.shields.io/badge/Figma-164E63?style=for-the-badge&logo=figma&logoColor=white)
@@ -169,13 +147,9 @@
 
 </div>
 
-<br/>
+<br/><br/>
 
----
-
-## 🧭 My Voyage · Experience
-
-지금까지 항해하며 마주한 다양한 경험들.
+### 🧭 Experience
 
 | Period | Experience |
 | :---: | :--- |
@@ -185,39 +159,17 @@
 | 2025 | **Frontend Track** @ LIKELION Seokyeong University 13th |
 | 2025 | **4th KEIT Tech Focus Supporters** (한국산업기술기획평가원) |
 
-<br/>
+<br/><br/>
 
-## 🏆 Milestones · Awards
+### 🏆 Milestones · Awards
 
 | Year | Award |
 | :---: | :--- |
 | **2025** | **LIKELION 13th Line4thon Hackathon** – **PLINK** · **우수상** |
 
-<br/>
-
----
-
-## 🐋 Beyond the Shore · Interests
-
-아직 가보지 못한 바다에는 어떤 것들이 있을까요?
-
-개발에서 시작된 호기심을 바탕으로 다양한 영역을 탐구하고 있습니다.
-
-| Interest | What I'm Exploring |
-| :--- | :--- |
-| **Frontend Engineering** | 웹 성능 최적화, 렌더링, 프론트엔드 아키텍처 |
-| **Product & Growth** | 사용자 행동 분석, A/B 테스트, 전환율 및 리텐션 |
-| **Cloud Infrastructure** | AWS, CDN, 글로벌 서비스 인프라 |
-| **UX Engineering** | 인터랙션, 접근성, 데이터 기반 사용자 경험 개선 |
-| **Service Operations** | 모니터링, 테스트 자동화, 서비스 운영 안정성 |
-
-<br/>
-
----
-
 <div align="center">
 
-## 🐠 Learning in Public
+### 🐠 Learning in Public
 
 모든 궁금증에 답을 찾을 수는 없지만,<br/>
 적어도 그 답을 찾아가는 과정은 기록하려고 합니다.
@@ -230,13 +182,9 @@
 [![Velog](https://img.shields.io/badge/Velog-0891B2?style=for-the-badge&logo=velog&logoColor=white)](https://velog.io/@agness4011)
 [![Tistory](https://img.shields.io/badge/Tistory-0369A1?style=for-the-badge&logo=tistory&logoColor=white)](https://hyeonsu-library.tistory.com/)
 
-<br/>
+<br/><br/>
 
----
-
-## 📮 Message in a Bottle · Contact
-
-바다에 띄우는 작은 편지.
+### 📮 Contact
 
 새로운 프로젝트, 기술적인 이야기,<br/>
 그리고 서로의 궁금증을 나누는 것을 좋아합니다.
@@ -250,20 +198,10 @@ hyeonsu-k@naver.com
 
 <br/>
 
-[![Gmail](https://img.shields.io/badge/Gmail-082F49?style=flat-square&logo=gmail&logoColor=white)](mailto:hyeonsukim05@gmail.com)
-[![Naver](https://img.shields.io/badge/Naver-0369A1?style=flat-square&logo=naver&logoColor=white)](mailto:hyeonsu-k@naver.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-082F49?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hyeonsukim/)
+[![Gmail](https://img.shields.io/badge/Gmail-0369A1?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hyeonsukim05@gmail.com)
+[![Naver](https://img.shields.io/badge/Naver-0891B2?style=for-the-badge&logo=naver&logoColor=white)](mailto:hyeonsu-k@naver.com)
 
-<br/>
-
----
-
-<br/>
-
-### 아직 끓여보고 싶은 바다가 많습니다.
-
-*One drop at a time.*
-
-<br/>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:082F49,50:0369A1,100:67E8F9&height=130&section=footer"/>
 
