@@ -133,6 +133,7 @@ _아직 끓여보고 싶은 바다가 많습니다._
 
 #### DevOps & Infrastructure
 
+![AWS](https://img.shields.io/badge/AWS-155E75?style=for-the-badge&logo=amazonwebservices&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-155E75?style=for-the-badge&logo=docker&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-155E75?style=for-the-badge&logo=vercel&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-155E75?style=for-the-badge&logo=githubactions&logoColor=white)
