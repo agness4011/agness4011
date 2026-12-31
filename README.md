@@ -5,17 +5,19 @@
 ### 바닷물을 끓여보는 중입니다. 🌊
 
 
-궁금한 게 생기면 일단 만들어 보는 개발자 **김현수**입니다.
-
 모스부호가 재미있어서 웹 서비스를 만들었더니, 출시 **3일** 만에 **하루 1,500명**이 방문했습니다.
 
-**6개월간** 팀 기반 사이드 프로젝트에서 실서비스를 개발하고 운영하며, 다양한 직군과 협업하고 실무형 개발 환경에 적응하는 경험을 쌓았습니다.
+**6개월간** 팀 기반 사이드 프로젝트에서 거의 하루도 빠짐없이 스크럼에 참여하며 실서비스를 개발·운영하고, 다양한 직군과 협업하며 실무형 개발 환경에 적응하는 경험을 쌓았습니다.
 
-느린 웹페이지를 개선하다 보니 웹 성능에, 배포 이후의 문제를 마주하다 보니 _테스트와 모니터링에_, 직접 서비스를 운영하다 보니 _데이터와 그로스_ 에도 관심이 생겼습니다.
+느린 웹페이지를 개선하다 보니 **웹 성능**에, 배포 이후의 문제를 마주하다 보니 **테스트와 모니터링**에, 직접 서비스를 운영하다 보니 **데이터와 그로스**에도 관심이 생겼습니다.
+늘어나는 트래픽을 분석하고 더 안정적인 서비스 환경을 고민하다 보니 **서버와 클라우드**까지 관심의 영역이 넓어졌습니다.
+
+프론트엔드에서 시작했지만, 화면 너머의 기술과 사용자 경험, 서비스의 성장까지 고민하며 **프로덕트 전체를 이해하고 책임질 수 있는 개발자**로 성장하고 싶습니다.
+
 익숙하지 않은 환경에서 새로운 것을 배우고, 배운 것을 실제 서비스에 적용하는 과정이 즐겁습니다.
-그렇게 하나의 궁금증이 또 다른 궁금증으로 이어지는 개발을 하고 있습니다.
 
 _아직 끓여보고 싶은 바다가 많습니다._
+
 
 <br/>
 
@@ -45,8 +47,7 @@ _아직 끓여보고 싶은 바다가 많습니다._
 - 자체 A/B 테스트 시스템 및 회원가입 이탈 분석 환경 구축
 - 배포 버전별 전환율 비교 및 관리자용 그로스 분석 대시보드 개발
 - 10개국 이상 언어 지원 및 글로벌 서비스 운영
-
-Product Development Growth Engineering Data-driven UX Internationalization
+- 외부 후원 플랫폼 서비스 연계 제안 수신 및 자발적 후원 기반 수익화 모델 검토
 
 [![Live Service](https://img.shields.io/badge/Live_Service-0284C7?style=flat-square&logo=vercel&logoColor=white)](https://morse-coin.vercel.app)
 
@@ -60,18 +61,17 @@ Product Development Growth Engineering Data-driven UX Internationalization
 
 보호자와 유치원 원장에게 더 빠르고 안정적인 서비스를 제공하기 위해 웹·앱 개발부터 성능 최적화, 모니터링 및 개발 환경 개선까지 경험하고 있습니다.
 
-- Next.js 및 React Native(Expo) 기반 웹·앱 서비스 개발
-- 원장 인증, 보호자 연결, 앨범 및 마이페이지 등 주요 사용자 플로우 개발
+- **MAU 200명대** 실서비스 개발 및 운영
+- Next.js·React Native(Expo) 기반 웹·앱 개발 및 주요 사용자 플로우 구현
 - 원장 앨범 페이지 LCP **91.8% 개선 (118.6s → 9.7s)**
-- JavaScript 번들 크기 **22.3MB → 4.2MB** 개선
-- Lighthouse CI 기반 웹 성능 측정 및 자동화 구축
-- Sentry 기반 오류 및 성능 모니터링 환경 구축
-- Playwright 기반 E2E 테스트
-- WebView–Native 경계 및 딥링크 이슈 분석·개선
-- Spring Boot 및 MySQL 기반 REST API 개발 및 연동
-- GA4 사용자 행동 분석 및 Jira 기반 스프린트 협업
+- JavaScript 번들 크기 **81.2% 감소 (22.3MB → 4.2MB)**
+- Lighthouse CI 모니터링 범위 **120% 확대 (5개 → 11개 페이지)** 및 선별 측정을 통한 측정 횟수 **60~80% 감소 (15회 → 3~6회)**
+- 동적 베이스라인·캐싱 최적화를 통한 CI 검사 시간 **29.8~59.5% 단축 (8분 51초 → 3분 35초~6분 13초)**
+- GA4·Core Web Vitals·RICE 기반 P0/P1/P2 성능 개선 우선순위 산정 자동화
+- Sentry·Playwright 기반 모니터링 및 E2E 테스트 환경 구축
+- WebView–Native 연동, 딥링크 개선 및 Spring Boot·MySQL 기반 REST API 개발
+- Jira 기반 2주 단위 스프린트 협업
 
-Frontend Engineering Web Performance Monitoring Test Automation
 
 [![Live Service](https://img.shields.io/badge/Live_Service-0284C7?style=flat-square&logo=googlechrome&logoColor=white)](https://home.knockdog.net)
 [![GitHub](https://img.shields.io/badge/GitHub-082F49?style=flat-square&logo=github&logoColor=white)](https://github.com/PetCampus-Inc/daeng_v2_front)
@@ -154,9 +154,9 @@ Frontend Engineering Web Performance Monitoring Test Automation
 ### 🧭 Experience
 
 | Period | Experience |
-| :---: | :--- |
-| 2026.12 ~ Present | **Creator & Solo Developer** @ Morse Coin [[Service]](https://morse-coin.vercel.app) |
-| 2026 ~ Present | **Frontend Developer** @ Knockdog [[GitHub]](https://github.com/PetCampus-Inc/daeng_v2_front) |
+| 2026.12 ~ Present | **AWS SKU SBG ㅡ AWS Cloud & Security Study** |
+| 2026.12 ~ Present | **Fullstack Developer** @ Morse Coin [[Service]](https://morse-coin.vercel.app) |
+| 2026.6 ~ 2026.12 | **Frontend Developer** @ Knockdog [[GitHub]](https://github.com/PetCampus-Inc/daeng_v2_front) |
 | 2026 ~ Present | **Frontend Staff** @ LIKELION Seokyeong University 14th |
 | 2025 | **Frontend Track** @ LIKELION Seokyeong University 13th |
 | 2025 | **4th KEIT Tech Focus Supporters** (한국산업기술기획평가원) |
@@ -167,7 +167,7 @@ Frontend Engineering Web Performance Monitoring Test Automation
 
 | Year | Award |
 | :---: | :--- |
-| **2025** | **LIKELION 13th Line4thon Hackathon** – **PLINK** · **우수상** |
+| **2025** | **LIKELION 13th Line4thon Hackathon** – **PLINK** · **우수상** (3rd / 120) |
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:082F49,50:0369A1,100:67E8F9&height=130&section=footer"/>
 
