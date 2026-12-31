@@ -34,7 +34,7 @@ _아직 끓여보고 싶은 바다가 많습니다._
 
 > 점과 선으로 전 세계를 연결하는 모스부호 학습 및 실시간 소통 플랫폼
 
-2026.12 ~ Present · Creator & Solo Developer
+2026.12 ~ Present · Fullstack Developer
 
 모스부호라는 작은 호기심에서 시작해 직접 기획하고 개발한 글로벌 웹 서비스입니다.
 
@@ -57,7 +57,7 @@ _아직 끓여보고 싶은 바다가 많습니다._
 
 > 반려견 보호자와 유치원을 연결하는 B2B2C 플랫폼
 
-2026 ~ Present · Frontend Developer
+2026.06 ~ 2026.12 · Frontend Developer
 
 보호자와 유치원 원장에게 더 빠르고 안정적인 서비스를 제공하기 위해 웹·앱 개발부터 성능 최적화, 모니터링 및 개발 환경 개선까지 경험하고 있습니다.
 
@@ -65,12 +65,12 @@ _아직 끓여보고 싶은 바다가 많습니다._
 - Next.js·React Native(Expo) 기반 웹·앱 개발 및 주요 사용자 플로우 구현
 - 원장 앨범 페이지 LCP **91.8% 개선 (118.6s → 9.7s)**
 - JavaScript 번들 크기 **81.2% 감소 (22.3MB → 4.2MB)**
-- Lighthouse CI 모니터링 범위 **120% 확대 (5개 → 11개 페이지)** 및 선별 측정을 통한 측정 횟수 **60~80% 감소 (15회 → 3~6회)**
-- 동적 베이스라인·캐싱 최적화를 통한 CI 검사 시간 **29.8~59.5% 단축 (8분 51초 → 3분 35초~6분 13초)**
+- Lighthouse CI 모니터링 범위 **120% 확대 (5개 → 11개 페이지)** 및 선별 측정을 통한 측정 횟수 **60~80% 감소** (15회 → 3~6회)
+- 동적 베이스라인·캐싱 최적화를 통한 CI 검사 시간 **29.8~59.5% 단축** (8분 51초 → 3분 35초~6분 13초)
 - GA4·Core Web Vitals·RICE 기반 P0/P1/P2 성능 개선 우선순위 산정 자동화
 - Sentry·Playwright 기반 모니터링 및 E2E 테스트 환경 구축
 - WebView–Native 연동, 딥링크 개선 및 Spring Boot·MySQL 기반 REST API 개발
-- Jira 기반 2주 단위 스프린트 협업
+- Jira 기반 2주 단위 실무형 스프린트 협업
 
 
 [![Live Service](https://img.shields.io/badge/Live_Service-0284C7?style=flat-square&logo=googlechrome&logoColor=white)](https://home.knockdog.net)
