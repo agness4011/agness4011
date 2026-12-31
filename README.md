@@ -149,14 +149,16 @@ _아직 끓여보고 싶은 바다가 많습니다._
 
 </div>
 
+
 <br/><br/>
 
 ### 🧭 Experience
 
 | Period | Experience |
-| 2026.12 ~ Present | **AWS SKU SBG ㅡ AWS Cloud & Security Study** |
+| :---: | :--- |
+| 2026.12 ~ Present | **AWS SKU SBG – AWS Cloud & Security Study** |
 | 2026.12 ~ Present | **Fullstack Developer** @ Morse Coin [[Service]](https://morse-coin.vercel.app) |
-| 2026.6 ~ 2026.12 | **Frontend Developer** @ Knockdog [[GitHub]](https://github.com/PetCampus-Inc/daeng_v2_front) |
+| 2026.06 ~ 2026.12 | **Frontend Developer** @ Knockdog [[GitHub]](https://github.com/PetCampus-Inc/daeng_v2_front) |
 | 2026 ~ Present | **Frontend Staff** @ LIKELION Seokyeong University 14th |
 | 2025 | **Frontend Track** @ LIKELION Seokyeong University 13th |
 | 2025 | **4th KEIT Tech Focus Supporters** (한국산업기술기획평가원) |
